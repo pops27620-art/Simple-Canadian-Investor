@@ -1,0 +1,13 @@
+Simple Canadian Investor — Website V2.3 / Financial Learning Centre V2.0
+2027 edition — production deployment package prepared December 5, 2026.
+
+Includes all 46 bilingual illustrated lessons, 62 glossary entries, seven module quizzes and the final quiz. Preserves original lesson IDs, localStorage key and all other application files. Adds a manual, local progress backup/restore code (merges valid IDs; rejects invalid codes), improves line-chart legends, adds contributions and nominal pension comparison lines, improves printed lesson branding, preserves language on return to homepage, and clarifies FHSA re-participation and French bond terminology. No new analytics or transmission of quiz answers or financial inputs.
+
+Final package checks: 281 embedded Chromium lesson/glossary/quiz checks plus 222 additional checks covering all 92 mobile lesson layouts and chart rendering, storage-interface simulation, backup migration, print-PDF generation for three samples, unchanged other app files, JS syntax. Mathematical equations independently re-run; 306 automatic passes and four manually confirmed ETF allocation equations (27,200 / 40,000 = 68%; 12,800 / 40,000 = 32%, each in both languages). Previous validation reports retained as historical records. Key Canadian rules reviewed against official sources, including TFSA withdrawals, FHSA contributions, CPP/OAS timing, and Budget 2026 RRSP-for-life proposal (not treated as enacted). Reference pages:
+https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/withdraw.html
+https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/contributing-your-fhsa.html
+https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html
+https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html
+https://budget.canada.ca/2026/report-rapport/tm-mf-en.html
+
+Acceptance limitations: managed Chromium blocks actual URL navigation. Actual deployed Render navigation, real-origin localStorage across browser restarts, and live external link clicks were not tested. Storage-interface simulation and manual backup restoration in a separate document passed, not proof of browser persistence. Safari/WebKit unavailable; physical printing not tested. French content reviewed by AI, not independently certified by a native proofreader; Canadian rules reviewed as of December 5, 2026, not a professional legal/tax audit or guarantee of future 2027 legislation. Production package can be uploaded; deployment itself has not been performed. Keep prior V2.2 package as rollback. No claim of full independent certification.

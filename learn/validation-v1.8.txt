@@ -1,0 +1,2 @@
+Learning Centre V1.8 — partial validation, 2026-12-05
+281 Chromium embedded-page checks passed (see CSV). Actual origin navigation blocked by administrator; persistence across reload and live links not verified. In-session progress passed. French MER decimal notation corrected. Independently recomputed MER and retirement savings examples. Full mathematical, regulatory, glossary and French proofreading audit, Safari and printing outstanding. Not approved for public release. Other website applications unchanged relative to V2.0.

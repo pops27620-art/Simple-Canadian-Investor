@@ -1,0 +1,96 @@
+Check,Passed
+home,True
+en glossary count,True
+en bilingual search,True
+en empty search,True
+en alphabet filter,True
+en linked lesson,True
+en quiz 0 count,True
+en quiz 0 incomplete,True
+en quiz 0 correct,True
+en quiz 0 feedback,True
+en quiz 0 wrong,True
+en quiz 1 count,True
+en quiz 1 incomplete,True
+en quiz 1 correct,True
+en quiz 1 feedback,True
+en quiz 1 wrong,True
+en quiz 2 count,True
+en quiz 2 incomplete,True
+en quiz 2 correct,True
+en quiz 2 feedback,True
+en quiz 2 wrong,True
+en quiz 3 count,True
+en quiz 3 incomplete,True
+en quiz 3 correct,True
+en quiz 3 feedback,True
+en quiz 3 wrong,True
+en quiz 4 count,True
+en quiz 4 incomplete,True
+en quiz 4 correct,True
+en quiz 4 feedback,True
+en quiz 4 wrong,True
+en quiz 5 count,True
+en quiz 5 incomplete,True
+en quiz 5 correct,True
+en quiz 5 feedback,True
+en quiz 5 wrong,True
+en quiz 6 count,True
+en quiz 6 incomplete,True
+en quiz 6 correct,True
+en quiz 6 feedback,True
+en quiz 6 wrong,True
+en quiz 7 count,True
+en quiz 7 incomplete,True
+en quiz 7 correct,True
+en quiz 7 feedback,True
+en quiz 7 wrong,True
+fr glossary count,True
+fr bilingual search,True
+fr empty search,True
+fr alphabet filter,True
+fr linked lesson,True
+fr quiz 0 count,True
+fr quiz 0 incomplete,True
+fr quiz 0 correct,True
+fr quiz 0 feedback,True
+fr quiz 0 wrong,True
+fr quiz 1 count,True
+fr quiz 1 incomplete,True
+fr quiz 1 correct,True
+fr quiz 1 feedback,True
+fr quiz 1 wrong,True
+fr quiz 2 count,True
+fr quiz 2 incomplete,True
+fr quiz 2 correct,True
+fr quiz 2 feedback,True
+fr quiz 2 wrong,True
+fr quiz 3 count,True
+fr quiz 3 incomplete,True
+fr quiz 3 correct,True
+fr quiz 3 feedback,True
+fr quiz 3 wrong,True
+fr quiz 4 count,True
+fr quiz 4 incomplete,True
+fr quiz 4 correct,True
+fr quiz 4 feedback,True
+fr quiz 4 wrong,True
+fr quiz 5 count,True
+fr quiz 5 incomplete,True
+fr quiz 5 correct,True
+fr quiz 5 feedback,True
+fr quiz 5 wrong,True
+fr quiz 6 count,True
+fr quiz 6 incomplete,True
+fr quiz 6 correct,True
+fr quiz 6 feedback,True
+fr quiz 6 wrong,True
+fr quiz 7 count,True
+fr quiz 7 incomplete,True
+fr quiz 7 correct,True
+fr quiz 7 feedback,True
+fr quiz 7 wrong,True
+language switch retains answers,True
+mobile quiz,True
+mobile glossary,True
+runtime errors,True

@@ -1,0 +1,282 @@
+Check,Passed
+home,True
+en glossary count,True
+en bilingual search,True
+en empty search,True
+en alphabet filter,True
+en linked lesson,True
+en quiz 0 count,True
+en quiz 0 incomplete,True
+en quiz 0 correct,True
+en quiz 0 feedback,True
+en quiz 0 wrong,True
+en quiz 1 count,True
+en quiz 1 incomplete,True
+en quiz 1 correct,True
+en quiz 1 feedback,True
+en quiz 1 wrong,True
+en quiz 2 count,True
+en quiz 2 incomplete,True
+en quiz 2 correct,True
+en quiz 2 feedback,True
+en quiz 2 wrong,True
+en quiz 3 count,True
+en quiz 3 incomplete,True
+en quiz 3 correct,True
+en quiz 3 feedback,True
+en quiz 3 wrong,True
+en quiz 4 count,True
+en quiz 4 incomplete,True
+en quiz 4 correct,True
+en quiz 4 feedback,True
+en quiz 4 wrong,True
+en quiz 5 count,True
+en quiz 5 incomplete,True
+en quiz 5 correct,True
+en quiz 5 feedback,True
+en quiz 5 wrong,True
+en quiz 6 count,True
+en quiz 6 incomplete,True
+en quiz 6 correct,True
+en quiz 6 feedback,True
+en quiz 6 wrong,True
+en quiz 7 count,True
+en quiz 7 incomplete,True
+en quiz 7 correct,True
+en quiz 7 feedback,True
+en quiz 7 wrong,True
+fr glossary count,True
+fr bilingual search,True
+fr empty search,True
+fr alphabet filter,True
+fr linked lesson,True
+fr quiz 0 count,True
+fr quiz 0 incomplete,True
+fr quiz 0 correct,True
+fr quiz 0 feedback,True
+fr quiz 0 wrong,True
+fr quiz 1 count,True
+fr quiz 1 incomplete,True
+fr quiz 1 correct,True
+fr quiz 1 feedback,True
+fr quiz 1 wrong,True
+fr quiz 2 count,True
+fr quiz 2 incomplete,True
+fr quiz 2 correct,True
+fr quiz 2 feedback,True
+fr quiz 2 wrong,True
+fr quiz 3 count,True
+fr quiz 3 incomplete,True
+fr quiz 3 correct,True
+fr quiz 3 feedback,True
+fr quiz 3 wrong,True
+fr quiz 4 count,True
+fr quiz 4 incomplete,True
+fr quiz 4 correct,True
+fr quiz 4 feedback,True
+fr quiz 4 wrong,True
+fr quiz 5 count,True
+fr quiz 5 incomplete,True
+fr quiz 5 correct,True
+fr quiz 5 feedback,True
+fr quiz 5 wrong,True
+fr quiz 6 count,True
+fr quiz 6 incomplete,True
+fr quiz 6 correct,True
+fr quiz 6 feedback,True
+fr quiz 6 wrong,True
+fr quiz 7 count,True
+fr quiz 7 incomplete,True
+fr quiz 7 correct,True
+fr quiz 7 feedback,True
+fr quiz 7 wrong,True
+language switch retains answers,True
+en lesson 0 math and visual,True
+en lesson 0 feedback,True
+en lesson 1 math and visual,True
+en lesson 1 feedback,True
+en lesson 2 math and visual,True
+en lesson 2 feedback,True
+en lesson 3 math and visual,True
+en lesson 3 feedback,True
+en lesson 4 math and visual,True
+en lesson 4 feedback,True
+en lesson 5 math and visual,True
+en lesson 5 feedback,True
+en lesson 6 math and visual,True
+en lesson 6 feedback,True
+en lesson 7 math and visual,True
+en lesson 7 feedback,True
+en lesson 8 math and visual,True
+en lesson 8 feedback,True
+en lesson 9 math and visual,True
+en lesson 9 feedback,True
+en lesson 10 math and visual,True
+en lesson 10 feedback,True
+en lesson 11 math and visual,True
+en lesson 11 feedback,True
+en lesson 12 math and visual,True
+en lesson 12 feedback,True
+en lesson 13 math and visual,True
+en lesson 13 feedback,True
+en lesson 14 math and visual,True
+en lesson 14 feedback,True
+en lesson 15 math and visual,True
+en lesson 15 feedback,True
+en lesson 16 math and visual,True
+en lesson 16 feedback,True
+en lesson 17 math and visual,True
+en lesson 17 feedback,True
+en lesson 18 math and visual,True
+en lesson 18 feedback,True
+en lesson 19 math and visual,True
+en lesson 19 feedback,True
+en lesson 20 math and visual,True
+en lesson 20 feedback,True
+en lesson 21 math and visual,True
+en lesson 21 feedback,True
+en lesson 22 math and visual,True
+en lesson 22 feedback,True
+en lesson 23 math and visual,True
+en lesson 23 feedback,True
+en lesson 24 math and visual,True
+en lesson 24 feedback,True
+en lesson 25 math and visual,True
+en lesson 25 feedback,True
+en lesson 26 math and visual,True
+en lesson 26 feedback,True
+en lesson 27 math and visual,True
+en lesson 27 feedback,True
+en lesson 28 math and visual,True
+en lesson 28 feedback,True
+en lesson 29 math and visual,True
+en lesson 29 feedback,True
+en lesson 30 math and visual,True
+en lesson 30 feedback,True
+en lesson 31 math and visual,True
+en lesson 31 feedback,True
+en lesson 32 math and visual,True
+en lesson 32 feedback,True
+en lesson 33 math and visual,True
+en lesson 33 feedback,True
+en lesson 34 math and visual,True
+en lesson 34 feedback,True
+en lesson 35 math and visual,True
+en lesson 35 feedback,True
+en lesson 36 math and visual,True
+en lesson 36 feedback,True
+en lesson 37 math and visual,True
+en lesson 37 feedback,True
+en lesson 38 math and visual,True
+en lesson 38 feedback,True
+en lesson 39 math and visual,True
+en lesson 39 feedback,True
+en lesson 40 math and visual,True
+en lesson 40 feedback,True
+en lesson 41 math and visual,True
+en lesson 41 feedback,True
+en lesson 42 math and visual,True
+en lesson 42 feedback,True
+en lesson 43 math and visual,True
+en lesson 43 feedback,True
+en lesson 44 math and visual,True
+en lesson 44 feedback,True
+en lesson 45 math and visual,True
+en lesson 45 feedback,True
+fr lesson 0 math and visual,True
+fr lesson 0 feedback,True
+fr lesson 1 math and visual,True
+fr lesson 1 feedback,True
+fr lesson 2 math and visual,True
+fr lesson 2 feedback,True
+fr lesson 3 math and visual,True
+fr lesson 3 feedback,True
+fr lesson 4 math and visual,True
+fr lesson 4 feedback,True
+fr lesson 5 math and visual,True
+fr lesson 5 feedback,True
+fr lesson 6 math and visual,True
+fr lesson 6 feedback,True
+fr lesson 7 math and visual,True
+fr lesson 7 feedback,True
+fr lesson 8 math and visual,True
+fr lesson 8 feedback,True
+fr lesson 9 math and visual,True
+fr lesson 9 feedback,True
+fr lesson 10 math and visual,True
+fr lesson 10 feedback,True
+fr lesson 11 math and visual,True
+fr lesson 11 feedback,True
+fr lesson 12 math and visual,True
+fr lesson 12 feedback,True
+fr lesson 13 math and visual,True
+fr lesson 13 feedback,True
+fr lesson 14 math and visual,True
+fr lesson 14 feedback,True
+fr lesson 15 math and visual,True
+fr lesson 15 feedback,True
+fr lesson 16 math and visual,True
+fr lesson 16 feedback,True
+fr lesson 17 math and visual,True
+fr lesson 17 feedback,True
+fr lesson 18 math and visual,True
+fr lesson 18 feedback,True
+fr lesson 19 math and visual,True
+fr lesson 19 feedback,True
+fr lesson 20 math and visual,True
+fr lesson 20 feedback,True
+fr lesson 21 math and visual,True
+fr lesson 21 feedback,True
+fr lesson 22 math and visual,True
+fr lesson 22 feedback,True
+fr lesson 23 math and visual,True
+fr lesson 23 feedback,True
+fr lesson 24 math and visual,True
+fr lesson 24 feedback,True
+fr lesson 25 math and visual,True
+fr lesson 25 feedback,True
+fr lesson 26 math and visual,True
+fr lesson 26 feedback,True
+fr lesson 27 math and visual,True
+fr lesson 27 feedback,True
+fr lesson 28 math and visual,True
+fr lesson 28 feedback,True
+fr lesson 29 math and visual,True
+fr lesson 29 feedback,True
+fr lesson 30 math and visual,True
+fr lesson 30 feedback,True
+fr lesson 31 math and visual,True
+fr lesson 31 feedback,True
+fr lesson 32 math and visual,True
+fr lesson 32 feedback,True
+fr lesson 33 math and visual,True
+fr lesson 33 feedback,True
+fr lesson 34 math and visual,True
+fr lesson 34 feedback,True
+fr lesson 35 math and visual,True
+fr lesson 35 feedback,True
+fr lesson 36 math and visual,True
+fr lesson 36 feedback,True
+fr lesson 37 math and visual,True
+fr lesson 37 feedback,True
+fr lesson 38 math and visual,True
+fr lesson 38 feedback,True
+fr lesson 39 math and visual,True
+fr lesson 39 feedback,True
+fr lesson 40 math and visual,True
+fr lesson 40 feedback,True
+fr lesson 41 math and visual,True
+fr lesson 41 feedback,True
+fr lesson 42 math and visual,True
+fr lesson 42 feedback,True
+fr lesson 43 math and visual,True
+fr lesson 43 feedback,True
+fr lesson 44 math and visual,True
+fr lesson 44 feedback,True
+fr lesson 45 math and visual,True
+fr lesson 45 feedback,True
+in-session progress,True
+completed lessons retained in session,True
+mobile quiz,True
+mobile glossary,True
+runtime errors,True

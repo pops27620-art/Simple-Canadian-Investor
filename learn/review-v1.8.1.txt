@@ -1,0 +1,11 @@
+Simple Canadian Investor — Website V2.2 / Learning Centre V1.8.1
+Review date: 2026-12-05
+Status: corrected development release; not a fully validated public release.
+
+Corrections: principal definition now includes invested as well as borrowed money, in both languages. Replaced 16 investing reference URLs with FCAC investing-basics page. GIS lesson links directly to Service Canada GIS eligibility. Minor French bond-duration phrasing adjusted. Earlier French MER decimal correction retained.
+
+Validation: reran 281 embedded Chromium checks, all passed (validation-v1.8.1.csv). Glossary principal search passed in both languages. Generated a two-page French rebalancing lesson print PDF using Chromium and extracted text; physical printing and full visual print review not tested. All 310 equation checks in prior mathematical audit: 306 automatic passes and four manually confirmed percentage equations; formulas unchanged in this revision. Three relative learning-centre navigation targets exist in package. All 22 distinct current lesson reference destinations were located through web search or page retrieval, including the replacement investing and GIS pages; live clicking in deployed site not tested. Key rules reviewed against CRA/Service Canada/FCAC material, including RRSP contribution room, TFSA room, FHSA first-year room, RRIF minimums, CPP and OAS start ages, GIS eligibility and estate jurisdiction. This is not a legal or tax certification or exhaustive regulatory audit.
+
+Outstanding: real-origin localStorage persistence across browser restart, live deployed navigation, Safari/WebKit and physical printing, full independent native Canadian French proofreading, full legal/tax review (including changes before 2027 release), external blog link and live browser link-click tests. Browser administrator policy blocked actual navigation; embedded testing worked. No professional certification implied.
+
+Existing retirement simulator, calculator centre, ETF centre, charts and progress key preserved. Website version advanced to 2.2 and Learning Centre to 1.8.1 to distinguish this corrected package from 2.1/1.8.

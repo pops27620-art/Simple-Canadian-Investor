@@ -1,11 +1,6 @@
-Simple Canadian Investor — Website V1.0
-Retirement Simulator 2.20.1 / Financial Calculator Centre 1.6.1
-
-Extract this ZIP. Upload all contents (not the enclosing folder) to the existing GitHub repository root. Replace existing files and keep both folders intact. Commit and deploy latest commit on Render. Static publish directory remains unchanged.
-
-/ — new bilingual homepage
-/retirement/ — original bilingual retirement welcome page
-/simulator-en.html and /simulator-fr.html — original simulator URLs, retained to preserve bookmarks and existing browser storage paths
-/calculators/ — existing calculator centre
-
-GoatCounter is included on every HTML page. No financial calculation changes. The guide is a coming-in-2027 announcement only.
+Simple Canadian Investor — Website V2.3
+2027 edition / Financial Learning Centre V2.0 (production package)
+46 bilingual illustrated lessons, 62 glossary terms, seven module quizzes and final quiz.
+Upload all contents to the existing GitHub repository root, retaining folders. Deploy latest commit on Render.
+Existing lesson progress key preserved; optional local backup code added. Other applications unchanged.
+See learn/release-notes.txt for test scope and remaining environment-dependent acceptance checks.

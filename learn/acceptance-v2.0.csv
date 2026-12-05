@@ -1,0 +1,223 @@
+Check,Passed
+storage adapter seed and sanitization,True
+storage adapter writes original key and IDs,True
+backup exports completed IDs only,True
+backup merges and deduplicates,True
+restore confirmation visible,True
+invalid backup rejected without data loss,True
+storage failure falls back to manual backup,True
+manual restore in separate document,True
+en home navigation query,True
+en lesson 1 mobile width,True
+en lesson 1 chart finite,True
+en lesson 2 mobile width,True
+en lesson 2 chart finite,True
+en lesson 3 mobile width,True
+en lesson 3 chart finite,True
+en lesson 4 mobile width,True
+en lesson 4 chart finite,True
+en lesson 5 mobile width,True
+en lesson 5 chart finite,True
+en lesson 6 mobile width,True
+en lesson 6 chart finite,True
+en lesson 7 mobile width,True
+en lesson 7 chart finite,True
+en lesson 8 mobile width,True
+en lesson 8 chart finite,True
+en lesson 9 mobile width,True
+en lesson 9 chart finite,True
+en lesson 10 mobile width,True
+en lesson 10 chart finite,True
+en lesson 11 mobile width,True
+en lesson 11 chart finite,True
+en lesson 12 mobile width,True
+en lesson 12 chart finite,True
+en lesson 13 mobile width,True
+en lesson 13 chart finite,True
+en lesson 14 mobile width,True
+en lesson 14 chart finite,True
+en lesson 15 mobile width,True
+en lesson 15 chart finite,True
+en lesson 16 mobile width,True
+en lesson 16 chart finite,True
+en lesson 17 mobile width,True
+en lesson 17 chart finite,True
+en lesson 18 mobile width,True
+en lesson 18 chart finite,True
+en lesson 19 mobile width,True
+en lesson 19 chart finite,True
+en lesson 20 mobile width,True
+en lesson 20 chart finite,True
+en lesson 21 mobile width,True
+en lesson 21 chart finite,True
+en lesson 22 mobile width,True
+en lesson 22 chart finite,True
+en lesson 23 mobile width,True
+en lesson 23 chart finite,True
+en lesson 24 mobile width,True
+en lesson 24 chart finite,True
+en lesson 25 mobile width,True
+en lesson 25 chart finite,True
+en lesson 26 mobile width,True
+en lesson 26 chart finite,True
+en lesson 27 mobile width,True
+en lesson 27 chart finite,True
+en lesson 28 mobile width,True
+en lesson 28 chart finite,True
+en lesson 29 mobile width,True
+en lesson 29 chart finite,True
+en lesson 30 mobile width,True
+en lesson 30 chart finite,True
+en lesson 31 mobile width,True
+en lesson 31 chart finite,True
+en lesson 32 mobile width,True
+en lesson 32 chart finite,True
+en lesson 33 mobile width,True
+en lesson 33 chart finite,True
+en lesson 34 mobile width,True
+en lesson 34 chart finite,True
+en lesson 35 mobile width,True
+en lesson 35 chart finite,True
+en lesson 36 mobile width,True
+en lesson 36 chart finite,True
+en lesson 37 mobile width,True
+en lesson 37 chart finite,True
+en lesson 38 mobile width,True
+en lesson 38 chart finite,True
+en lesson 39 mobile width,True
+en lesson 39 chart finite,True
+en lesson 40 mobile width,True
+en lesson 40 chart finite,True
+en lesson 41 mobile width,True
+en lesson 41 chart finite,True
+en lesson 42 mobile width,True
+en lesson 42 chart finite,True
+en lesson 43 mobile width,True
+en lesson 43 chart finite,True
+en lesson 44 mobile width,True
+en lesson 44 chart finite,True
+en lesson 45 mobile width,True
+en lesson 45 chart finite,True
+en lesson 46 mobile width,True
+en lesson 46 chart finite,True
+en line 7 legend,True
+en line 24 legend,True
+en line 29 legend,True
+en line 40 legend,True
+fr home navigation query,True
+fr lesson 1 mobile width,True
+fr lesson 1 chart finite,True
+fr lesson 2 mobile width,True
+fr lesson 2 chart finite,True
+fr lesson 3 mobile width,True
+fr lesson 3 chart finite,True
+fr lesson 4 mobile width,True
+fr lesson 4 chart finite,True
+fr lesson 5 mobile width,True
+fr lesson 5 chart finite,True
+fr lesson 6 mobile width,True
+fr lesson 6 chart finite,True
+fr lesson 7 mobile width,True
+fr lesson 7 chart finite,True
+fr lesson 8 mobile width,True
+fr lesson 8 chart finite,True
+fr lesson 9 mobile width,True
+fr lesson 9 chart finite,True
+fr lesson 10 mobile width,True
+fr lesson 10 chart finite,True
+fr lesson 11 mobile width,True
+fr lesson 11 chart finite,True
+fr lesson 12 mobile width,True
+fr lesson 12 chart finite,True
+fr lesson 13 mobile width,True
+fr lesson 13 chart finite,True
+fr lesson 14 mobile width,True
+fr lesson 14 chart finite,True
+fr lesson 15 mobile width,True
+fr lesson 15 chart finite,True
+fr lesson 16 mobile width,True
+fr lesson 16 chart finite,True
+fr lesson 17 mobile width,True
+fr lesson 17 chart finite,True
+fr lesson 18 mobile width,True
+fr lesson 18 chart finite,True
+fr lesson 19 mobile width,True
+fr lesson 19 chart finite,True
+fr lesson 20 mobile width,True
+fr lesson 20 chart finite,True
+fr lesson 21 mobile width,True
+fr lesson 21 chart finite,True
+fr lesson 22 mobile width,True
+fr lesson 22 chart finite,True
+fr lesson 23 mobile width,True
+fr lesson 23 chart finite,True
+fr lesson 24 mobile width,True
+fr lesson 24 chart finite,True
+fr lesson 25 mobile width,True
+fr lesson 25 chart finite,True
+fr lesson 26 mobile width,True
+fr lesson 26 chart finite,True
+fr lesson 27 mobile width,True
+fr lesson 27 chart finite,True
+fr lesson 28 mobile width,True
+fr lesson 28 chart finite,True
+fr lesson 29 mobile width,True
+fr lesson 29 chart finite,True
+fr lesson 30 mobile width,True
+fr lesson 30 chart finite,True
+fr lesson 31 mobile width,True
+fr lesson 31 chart finite,True
+fr lesson 32 mobile width,True
+fr lesson 32 chart finite,True
+fr lesson 33 mobile width,True
+fr lesson 33 chart finite,True
+fr lesson 34 mobile width,True
+fr lesson 34 chart finite,True
+fr lesson 35 mobile width,True
+fr lesson 35 chart finite,True
+fr lesson 36 mobile width,True
+fr lesson 36 chart finite,True
+fr lesson 37 mobile width,True
+fr lesson 37 chart finite,True
+fr lesson 38 mobile width,True
+fr lesson 38 chart finite,True
+fr lesson 39 mobile width,True
+fr lesson 39 chart finite,True
+fr lesson 40 mobile width,True
+fr lesson 40 chart finite,True
+fr lesson 41 mobile width,True
+fr lesson 41 chart finite,True
+fr lesson 42 mobile width,True
+fr lesson 42 chart finite,True
+fr lesson 43 mobile width,True
+fr lesson 43 chart finite,True
+fr lesson 44 mobile width,True
+fr lesson 44 chart finite,True
+fr lesson 45 mobile width,True
+fr lesson 45 chart finite,True
+fr lesson 46 mobile width,True
+fr lesson 46 chart finite,True
+fr line 7 legend,True
+fr line 24 legend,True
+fr line 29 legend,True
+fr line 40 legend,True
+en print 29 brand and chart,True
+en print 29 PDF generated,True
+fr print 28 brand and chart,True
+fr print 28 PDF generated,True
+fr print 40 brand and chart,True
+fr print 40 PDF generated,True
+additional runtime errors absent,True
+unchanged calculators/app.js,True
+unchanged calculators/engine.js,True
+unchanged calculators/index.html,True
+unchanged etfs/directory.json,True
+unchanged etfs/index.html,True
+unchanged retirement/index.html,True
+unchanged simulator-en.html,True
+unchanged simulator-fr.html,True
+JS syntax learn/glossary.js,True
+JS syntax learn/visuals.js,True
+JS syntax learn/lessons.js,True
+JS syntax calculators/engine.js,True
+JS syntax calculators/app.js,True
