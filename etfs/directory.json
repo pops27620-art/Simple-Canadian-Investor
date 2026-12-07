@@ -1,14 +1,10 @@
 {
-  "reviewed": "2026-12-05",
   "fields": [
     "ticker",
     "exposure_en",
     "exposure_fr",
     "category_index",
     "issuer",
-    "mer_percent",
-    "return_1y_percent",
-    "return_3y_annualized_percent",
     "source_url"
   ],
   "funds": [
@@ -18,9 +14,6 @@
       "Actions canadiennes diversifiées",
       0,
       "iShares",
-      0.06,
-      13.79,
-      23.12,
       "https://www.blackrock.com/ca/investors/en/products/product-list"
     ],
     [
@@ -29,9 +22,6 @@
       "S&P 500",
       1,
       "iShares",
-      0.09,
-      10.58,
-      20.28,
       "https://www.blackrock.com/ca/investors/en/products/product-list"
     ],
     [
@@ -40,9 +30,6 @@
       "Marché américain global",
       1,
       "iShares",
-      0.07,
-      10.74,
-      19.93,
       "https://www.blackrock.com/ca/investors/en/products/product-list"
     ],
     [
@@ -51,9 +38,6 @@
       "Actions internationales développées",
       2,
       "iShares",
-      0.22,
-      11.16,
-      16.84,
       "https://www.blackrock.com/ca/investors/en/products/product-list"
     ],
     [
@@ -62,9 +46,6 @@
       "Marchés émergents",
       2,
       "iShares",
-      0.28,
-      14.77,
-      18.67,
       "https://www.blackrock.com/ca/investors/en/products/product-list"
     ],
     [
@@ -73,9 +54,6 @@
       "Actions mondiales hors Canada",
       2,
       "iShares",
-      0.22,
-      11.27,
-      18.96,
       "https://www.blackrock.com/ca/investors/en/products/product-list"
     ],
     [
@@ -84,9 +62,6 @@
       "Actions canadiennes à dividendes élevés",
       3,
       "iShares",
-      0.22,
-      28.73,
-      24.44,
       "https://www.blackrock.com/ca/investors/en/products/product-list"
     ],
     [
@@ -95,9 +70,6 @@
       "Actions canadiennes à dividendes élevés",
       3,
       "Vanguard",
-      null,
-      null,
-      null,
       "https://www.vanguard.ca/en/product/etf/equity/9560/vanguard-ftse-canadian-high-dividend-yield-index-etf"
     ],
     [
@@ -106,9 +78,6 @@
       "Banques canadiennes avec options d’achat couvertes",
       4,
       "BMO",
-      null,
-      null,
-      null,
       "https://www.bmoetfs.ca/etf-roadmap"
     ],
     [
@@ -117,9 +86,6 @@
       "Revenu des services financiers canadiens",
       4,
       "Hamilton",
-      null,
-      null,
-      null,
       "https://hamiltonetfs.com/etf/hmax/"
     ],
     [
@@ -128,9 +94,6 @@
       "Marché obligataire canadien diversifié",
       5,
       "iShares",
-      0.1,
-      -0.03,
-      3.81,
       "https://www.blackrock.com/ca/investors/en/products/product-list"
     ],
     [
@@ -139,9 +102,6 @@
       "Obligations canadiennes diversifiées",
       5,
       "BMO",
-      null,
-      null,
-      null,
       "https://www.bmoetfs.ca/etf-roadmap"
     ],
     [
@@ -150,9 +110,6 @@
       "Portefeuille de croissance",
       6,
       "iShares",
-      0.19,
-      9.54,
-      16.84,
       "https://www.blackrock.com/ca/investors/en/products/product-list"
     ],
     [
@@ -161,9 +118,6 @@
       "Portefeuille équilibré",
       6,
       "iShares",
-      0.18,
-      7.16,
-      13.46,
       "https://www.blackrock.com/ca/investors/en/products/product-list"
     ],
     [
@@ -172,9 +126,6 @@
       "Marché monétaire",
       7,
       "iShares",
-      0.13,
-      2.37,
-      3.36,
       "https://www.blackrock.com/ca/investors/en/products/product-list"
     ],
     [
@@ -183,9 +134,6 @@
       "Épargne à intérêt élevé",
       7,
       "Global X",
-      null,
-      null,
-      null,
       "https://www.globalx.ca/product/cash"
     ],
     [
@@ -194,9 +142,6 @@
       "Fiducies immobilières canadiennes",
       8,
       "iShares",
-      0.6,
-      7.38,
-      7.52,
       "https://www.blackrock.com/ca/investors/en/products/product-list"
     ],
     [
@@ -205,9 +150,6 @@
       "Secteur financier canadien",
       8,
       "iShares",
-      0.61,
-      24.26,
-      30.61,
       "https://www.blackrock.com/ca/investors/en/products/product-list"
     ],
     [
@@ -216,9 +158,6 @@
       "Actions privilégiées nord-américaines (couvertes en CAD)",
       9,
       "iShares",
-      0.5,
-      -1.49,
-      7.23,
       "https://www.blackrock.com/ca/investors/en/products/product-list"
     ],
     [
@@ -227,9 +166,6 @@
       "Actions canadiennes diversifiées",
       0,
       "Vanguard",
-      0.05,
-      null,
-      null,
       "https://www.vanguard.ca/en/product"
     ],
     [
@@ -238,9 +174,6 @@
       "Grandes sociétés américaines (S&P 500)",
       1,
       "Vanguard",
-      0.08,
-      null,
-      null,
       "https://www.vanguard.ca/en/product"
     ],
     [
@@ -249,9 +182,6 @@
       "Marché américain diversifié",
       1,
       "Vanguard",
-      null,
-      null,
-      null,
       "https://www.vanguard.ca/en/tools-and-resources/tax-centre"
     ],
     [
@@ -260,9 +190,6 @@
       "Marchés développés hors Amérique du Nord",
       2,
       "Vanguard",
-      0.21,
-      null,
-      null,
       "https://www.vanguard.ca/en/product"
     ],
     [
@@ -271,9 +198,6 @@
       "Actions des marchés émergents",
       2,
       "Vanguard",
-      0.24,
-      null,
-      null,
       "https://www.vanguard.ca/en/product"
     ],
     [
@@ -282,9 +206,6 @@
       "Actions mondiales hors Canada",
       2,
       "Vanguard",
-      null,
-      null,
-      null,
       "https://www.vanguard.ca/en/tools-and-resources/tax-centre"
     ],
     [
@@ -293,9 +214,6 @@
       "S&P 500, couvert en CAD",
       1,
       "Vanguard",
-      null,
-      null,
-      null,
       "https://www.vanguard.ca/en/tools-and-resources/tax-centre"
     ],
     [
@@ -304,9 +222,6 @@
       "Croissance des dividendes américains",
       3,
       "Vanguard",
-      null,
-      null,
-      null,
       "https://www.vanguard.ca/en/tools-and-resources/tax-centre"
     ],
     [
@@ -315,9 +230,6 @@
       "Obligations canadiennes diversifiées",
       5,
       "Vanguard",
-      0.08,
-      null,
-      null,
       "https://www.vanguard.ca/en/product"
     ],
     [
@@ -326,9 +238,6 @@
       "Obligations de sociétés canadiennes",
       5,
       "Vanguard",
-      0.16,
-      null,
-      null,
       "https://www.vanguard.ca/en/product"
     ],
     [
@@ -337,9 +246,6 @@
       "Obligations gouvernementales canadiennes",
       5,
       "Vanguard",
-      0.09,
-      null,
-      null,
       "https://www.vanguard.ca/en/product"
     ],
     [
@@ -348,9 +254,6 @@
       "Obligations canadiennes à long terme",
       5,
       "Vanguard",
-      0.17,
-      null,
-      null,
       "https://www.vanguard.ca/en/product"
     ],
     [
@@ -359,9 +262,6 @@
       "Obligations canadiennes à court terme",
       5,
       "Vanguard",
-      0.1,
-      null,
-      null,
       "https://www.vanguard.ca/en/product"
     ],
     [
@@ -370,9 +270,6 @@
       "Obligations de sociétés canadiennes à court terme",
       5,
       "Vanguard",
-      0.1,
-      null,
-      null,
       "https://www.vanguard.ca/en/product"
     ],
     [
@@ -381,9 +278,6 @@
       "Portefeuille entièrement en actions",
       6,
       "Vanguard",
-      0.22,
-      null,
-      null,
       "https://www.vanguard.ca/en/product"
     ],
     [
@@ -392,9 +286,6 @@
       "Portefeuille de croissance",
       6,
       "Vanguard",
-      0.22,
-      null,
-      null,
       "https://www.vanguard.ca/en/product"
     ],
     [
@@ -403,9 +294,6 @@
       "Portefeuille équilibré",
       6,
       "Vanguard",
-      0.22,
-      null,
-      null,
       "https://www.vanguard.ca/en/product"
     ],
     [
@@ -414,9 +302,6 @@
       "Portefeuille prudent",
       6,
       "Vanguard",
-      0.22,
-      null,
-      null,
       "https://www.vanguard.ca/en/product"
     ],
     [
@@ -425,9 +310,6 @@
       "Fiducies immobilières canadiennes",
       8,
       "Vanguard",
-      null,
-      null,
-      null,
       "https://www.vanguard.ca/en/tools-and-resources/tax-centre"
     ],
     [
@@ -436,9 +318,6 @@
       "Actions canadiennes diversifiées",
       0,
       "BMO",
-      null,
-      null,
-      null,
       "https://www.bmoetfs.ca/etf-roadmap"
     ],
     [
@@ -447,9 +326,6 @@
       "S&P 500",
       1,
       "BMO",
-      null,
-      null,
-      null,
       "https://www.bmoetfs.ca/etf-roadmap"
     ],
     [
@@ -458,9 +334,6 @@
       "Marchés émergents",
       2,
       "BMO",
-      null,
-      null,
-      null,
       "https://www.bmoetfs.ca/etf-roadmap"
     ],
     [
@@ -469,9 +342,6 @@
       "Banques canadiennes à pondération égale",
       8,
       "BMO",
-      null,
-      null,
-      null,
       "https://www.bmoetfs.ca/etf-roadmap"
     ],
     [
@@ -480,9 +350,6 @@
       "Actions canadiennes à faible volatilité",
       0,
       "BMO",
-      null,
-      null,
-      null,
       "https://www.bmoetfs.ca/etf-roadmap"
     ],
     [
@@ -491,9 +358,6 @@
       "Actions privilégiées à taux révisable",
       9,
       "BMO",
-      null,
-      null,
-      null,
       "https://www.bmoetfs.ca/etf-roadmap"
     ],
     [
@@ -502,9 +366,6 @@
       "Banques canadiennes avec effet de levier",
       8,
       "Hamilton",
-      null,
-      null,
-      null,
       "https://hamiltonetfs.com/our-etfs/"
     ],
     [
@@ -513,9 +374,6 @@
       "Secteur financier canadien bonifié",
       8,
       "Hamilton",
-      null,
-      null,
-      null,
       "https://hamiltonetfs.com/our-etfs/"
     ],
     [
@@ -524,9 +382,6 @@
       "Revenu canadien avec options couvertes",
       4,
       "Hamilton",
-      null,
-      null,
-      null,
       "https://hamiltonetfs.com/our-etfs/"
     ],
     [
@@ -535,9 +390,6 @@
       "Revenu américain avec options couvertes",
       4,
       "Hamilton",
-      null,
-      null,
-      null,
       "https://hamiltonetfs.com/etf/hyld/"
     ],
     [
@@ -546,9 +398,6 @@
       "Actions américaines avec options couvertes",
       4,
       "Hamilton",
-      null,
-      null,
-      null,
       "https://hamiltonetfs.com/etf/smax/"
     ],
     [
@@ -557,9 +406,6 @@
       "Actions canadiennes avec options couvertes",
       4,
       "Hamilton",
-      null,
-      null,
-      null,
       "https://hamiltonetfs.com/etf/cmax/"
     ],
     [
@@ -568,9 +414,6 @@
       "Technologie avec options couvertes",
       4,
       "Hamilton",
-      null,
-      null,
-      null,
       "https://hamiltonetfs.com/etf/Qmax/"
     ],
     [
@@ -579,9 +422,6 @@
       "S&P 500 avec options couvertes",
       4,
       "Global X",
-      null,
-      null,
-      null,
       "https://www.globalx.ca/product/uscc"
     ],
     [
@@ -590,9 +430,6 @@
       "Liquidités de catégorie société",
       7,
       "Global X",
-      null,
-      null,
-      null,
       "https://www.globalx.ca/product/hsav"
     ]
   ]
