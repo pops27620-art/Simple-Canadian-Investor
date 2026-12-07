@@ -1,6 +1,28 @@
 <!DOCTYPE html>
 
-<html lang="en-CA"><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Simple Canadian Investor | Retirement Simulator</title><style>
+<html lang="en-CA"><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Free Canadian Retirement Simulator | Simple Canadian Investor</title>
+<meta name="description" content="Explore Canadian retirement scenarios, CPP, OAS, pensions, savings, taxes and expenses with a free educational planning simulator.">
+<link rel="canonical" href="https://simplecanadianinvestor.ca/simulator-en.html">
+<link rel="alternate" hreflang="en-CA" href="https://simplecanadianinvestor.ca/simulator-en.html">
+<link rel="alternate" hreflang="fr-CA" href="https://simplecanadianinvestor.ca/simulator-fr.html">
+<link rel="alternate" hreflang="x-default" href="https://simplecanadianinvestor.ca/retirement/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Simple Canadian Investor">
+<meta property="og:title" content="Free Canadian Retirement Simulator | Simple Canadian Investor">
+<meta property="og:description" content="Explore Canadian retirement scenarios, CPP, OAS, pensions, savings, taxes and expenses with a free educational planning simulator.">
+<meta property="og:url" content="https://simplecanadianinvestor.ca/simulator-en.html">
+<meta property="og:locale" content="en_CA">
+<meta property="og:image" content="https://simplecanadianinvestor.ca/assets/social-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Simple Canadian Investor — Learn, Plan, Calculate, Research">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Canadian Retirement Simulator | Simple Canadian Investor">
+<meta name="twitter:description" content="Explore Canadian retirement scenarios, CPP, OAS, pensions, savings, taxes and expenses with a free educational planning simulator.">
+<meta name="twitter:image" content="https://simplecanadianinvestor.ca/assets/social-preview.png">
+<meta name="twitter:image:alt" content="Simple Canadian Investor — Learn, Plan, Calculate, Research">
+<style>
 *{box-sizing:border-box}body{margin:0;background:#f3f6f3;color:#20372b;font:16px system-ui,sans-serif}header{background:#194e38;color:white;padding:32px max(24px,calc((100% - 1150px)/2))}header small{letter-spacing:3px}h1{margin:10px 0;font-size:clamp(28px,4vw,42px)}main{max-width:1150px;margin:auto;padding:24px;display:grid;grid-template-columns:340px 1fr;gap:20px}section,aside{background:white;border:1px solid #d8e3da;border-radius:12px;padding:20px}h2{font-size:20px;margin-top:0}h3{font-size:15px;border-bottom:1px solid #d8e3da;padding-bottom:8px;margin-top:24px}label{display:block;font-size:13px;margin:12px 0 4px}input{width:100%;padding:10px;border:1px solid #aabdb0;border-radius:6px;font:inherit;color:inherit}button{background:#205c40;color:white;border:0;border-radius:6px;padding:11px 15px;font:inherit;cursor:pointer}button.secondary{background:#e6eee8;color:#194e38} .actions{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.metric{background:#edf4ee;padding:16px;border-radius:8px}.metric small{display:block}.metric strong{display:block;font-size:25px;margin-top:6px}svg{width:100%;height:auto}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:right;padding:8px;border-bottom:1px solid #e1e8e2}th:first-child,td:first-child{text-align:left}.scroll{overflow:auto;max-height:440px}th{position:sticky;top:0;background:#eaf1eb}.note{font-size:13px;color:#50675a;line-height:1.55}.error{color:#9c321d}footer{max-width:1150px;margin:auto;padding:0 24px 24px;font-size:12px}a{color:#205c40}@media(max-width:800px){main{grid-template-columns:1fr;padding:12px}.metric strong{font-size:20px}}@media print{header{padding:12px;color:#194e38;background:white}main{display:block;padding:0}aside,section{border:0;padding:10px}.actions{display:none}.scroll{max-height:none;overflow:visible}tr{break-inside:avoid}input{border:0;padding:2px}aside{break-after:page}}
 .printOnly{display:none}.scenarioArea{margin:26px 0}.scenarioArea button{font-size:12px;padding:7px}.scenarioArea td:first-child{overflow-wrap:anywhere;min-width:95px}#reportName{font-weight:600}@media print{@page{margin:12mm}body{background:white;font-size:11pt}header{padding:0 0 12px;border-bottom:2px solid #194e38}header h1{font-size:26px}aside,.screenOnly,#saveStatus,#saveFallback{display:none!important}.printOnly{display:block}section{padding:0}main{max-width:none}.metric{border:1px solid #ccc;padding:10px;break-inside:avoid}.metric strong{font-size:20px}svg{max-height:220px}table{font-size:9px}th,td{padding:4px}th{position:static}thead{display:table-header-group}h2,h3{break-after:avoid}.scenarioArea{break-inside:auto}footer{padding:10px 0}#reportInputs{margin:12px 0}#reportInputs table{font-size:10px}}.creatorNote{max-width:1102px;margin:20px auto 0;padding:16px 20px;background:white;border:1px solid #d8e3da;border-left:4px solid #286749;border-radius:8px;line-height:1.5}.creatorNote p{margin:5px 0 0}@media(max-width:800px){.creatorNote{margin:12px}}@media print{.creatorNote{margin:10px 0;break-inside:avoid}}[hidden]{display:none!important}
 main{display:block}#toolbar{margin-bottom:12px}nav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}nav button{background:#e6eee8;color:#194e38;flex:1 1 150px}nav button.selected{background:#194e38;color:white}.tabPanel{margin-bottom:16px}.tabPanel.inactive{display:none}#plan #fields{max-width:760px}#plan #fields h3,#plan #fields .note{grid-column:1/-1}#plan #fields input,#plan #fields select{max-width:100%}@media print{.tabPanel.inactive{display:block}#plan,#help,#toolbar,nav{display:none!important}.tabPanel{border:0}}

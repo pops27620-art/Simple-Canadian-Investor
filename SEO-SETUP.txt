@@ -1,0 +1,10 @@
+SEO SETUP — Website V2.7
+
+1. Upload all extracted contents to the existing GitHub repository, then deploy in Render.
+2. Check https://simplecanadianinvestor.ca/sitemap.xml and /robots.txt in your browser.
+3. Sign in at https://search.google.com/search-console using your Simple Canadian Investor account. Add Domain property simplecanadianinvestor.ca. Copy the verification TXT record Google provides into your domain DNS settings; do not remove existing records. Verify ownership. Alternatively use URL-prefix property and its HTML-file verification method.
+4. In Sitemaps submit https://simplecanadianinvestor.ca/sitemap.xml. Use URL Inspection for the homepage and main centres.
+5. At https://www.bing.com/webmasters/ add the site (or import the verified Search Console property if offered) and submit the same sitemap.
+6. Keep GoatCounter as configured. Test visitor counts in your own account after deployment.
+
+No new subscriptions. Search engines decide indexing and rankings; no guarantee. Feedback intentionally omitted from sitemap and marked noindex. Existing bilingual switches are preserved; only the simulator has dedicated language URLs. Full separate French landing pages may be a later enhancement. No verification token fabricated. Live deployment, search indexing and social crawler previews require post-deployment checks.

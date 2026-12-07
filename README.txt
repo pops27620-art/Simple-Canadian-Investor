@@ -1,4 +1,4 @@
-Simple Canadian Investor — Website V2.6.1
+Simple Canadian Investor — Website V2.7
 2027 edition / Financial Learning Centre V2.0 (production package)
 46 bilingual illustrated lessons, 62 glossary terms, seven module quizzes and final quiz.
 Upload all contents to the existing GitHub repository root, retaining folders. Deploy latest commit on Render.
@@ -10,3 +10,5 @@ Investor Guide Centre V1.0: guide/index.html, cover.png and original revised Eng
 ETF Research Centre V2.0: bilingual education, 53-entry directory, resource links, checklist and manual four-fund comparison. No live data, no market data subscriptions. Previous numeric snapshots removed.
 
 Visitor Feedback Centre V1.0: bilingual feedback page and links across all resource centres. See feedback/SETUP.txt for one-time Google Forms setup. Public responder URL configured in feedback/config.js. Confirm anonymous access and test a submission after deployment.
+
+SEO V2.7: canonical URLs, unique page titles/descriptions, social previews, sitemap.xml and robots.txt. Feedback page is noindex; remains accessible. Separate simulator languages use reciprocal hreflang with the retirement landing page as x-default. Other centres retain their existing language toggles (not separate French indexing URLs). See SEO-SETUP.txt.
