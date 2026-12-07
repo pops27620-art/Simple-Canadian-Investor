@@ -1,0 +1,17 @@
+VISITOR FEEDBACK CENTRE V1.0 — one-time activation
+
+1. Go to https://forms.google.com and create a blank form titled Simple Canadian Investor — Feedback / Commentaires.
+2. Add these bilingual questions (required unless marked optional):
+   Resource / Ressource (multiple choice): General website / Site Web; Retirement Simulator / Simulateur de retraite; Financial Calculator Centre / Centre de calculateurs financiers; Financial Learning Centre / Centre d’apprentissage financier; ETF Research Centre / Centre de recherche sur les FNB; Investor Guide / Guide de l’investisseur.
+   Usefulness / Utilité (linear scale 1–5, 1 = Not useful / Peu utile, 5 = Very useful / Très utile).
+   Feedback type / Type de commentaire (multiple choice): Suggestion / Suggestion; Error / Erreur; Feature request / Demande de fonctionnalité; General comment / Commentaire général.
+   Comments / Commentaires (paragraph).
+   Email for reply / Courriel pour réponse (optional short answer).
+   Form description: Please do not include financial or sensitive personal information. / N’indiquez aucune donnée financière ni aucun renseignement personnel sensible.
+3. In Settings, disable automatic email collection, required sign-in or limit to one response. Do not share response summaries publicly. Publish the form with responder access for anyone with the link (subject to your account settings). In a private browser window confirm it can be opened without signing in.
+4. On the Responses tab, use Link to Sheets to create a private response spreadsheet. Optionally enable email notifications for new responses from the Responses menu. Do not publish the response sheet.
+5. Copy the public responder link (not the edit link). In feedback/config.js, paste it inside the empty quotes after formUrl. Save and upload to GitHub. Render will deploy the change. The website explicitly displays an unavailable message until a valid responder URL is configured.
+6. Optional resource preselection: use the form's pre-fill feature, select a resource, generate and copy its prefilled responder link. Add the link to resourceUrls in config.js keyed by general, retirement, calculator, learning, research or guide. Example: resourceUrls: { retirement: "YOUR_PREFILLED_RESPONDER_URL" }. Only paste actual URLs from your form.
+7. Test one response in English and French on the live site and verify that each appears in your private Sheet. Delete test responses if desired.
+
+No paid services are required for ordinary Google Forms usage. The site does not collect financial inputs, store feedback or submit comments itself. Google Forms handles the submissions after visitors choose to open it. No fake confirmation is shown. Keep the form and sheet private except for public responder access.

@@ -1,4 +1,4 @@
-Simple Canadian Investor — Website V2.5
+Simple Canadian Investor — Website V2.6.1
 2027 edition / Financial Learning Centre V2.0 (production package)
 46 bilingual illustrated lessons, 62 glossary terms, seven module quizzes and final quiz.
 Upload all contents to the existing GitHub repository root, retaining folders. Deploy latest commit on Render.
@@ -8,3 +8,5 @@ See learn/release-notes.txt for test scope and remaining environment-dependent a
 Investor Guide Centre V1.0: guide/index.html, cover.png and original revised English PDF. The homepage now links to the guide. Upload only when ready for public access. No Word master included. Based on the supplied V2.3 package; if you have edited your live homepage separately, merge the guide card rather than replacing those edits.
 
 ETF Research Centre V2.0: bilingual education, 53-entry directory, resource links, checklist and manual four-fund comparison. No live data, no market data subscriptions. Previous numeric snapshots removed.
+
+Visitor Feedback Centre V1.0: bilingual feedback page and links across all resource centres. See feedback/SETUP.txt for one-time Google Forms setup. Public responder URL configured in feedback/config.js. Confirm anonymous access and test a submission after deployment.
