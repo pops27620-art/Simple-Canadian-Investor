@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Simple Canadian Investor App</title>
+<meta name="description" content="The Simple Canadian Investor mobile app launcher. Open free Canadian financial educational resources.">
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#194e38">
+<link rel="manifest" href="/app/manifest.webmanifest">
+<link rel="icon" href="/app/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/app/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="/app/app.css">
+<script defer src="/app/app.js"></script>
+<script async data-goatcounter="https://pops.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="masthead" id="home">
+  <div class="brand"><img src="/app/icons/icon-192.png" width="52" height="52" alt=""><div><strong>Simple Canadian Investor</strong><span data-en="Independent Canadian financial education" data-fr="Éducation financière canadienne indépendante">Independent Canadian financial education</span></div><button type="button" id="lang" class="language" aria-label="Français">FR</button></div>
+  <div class="hero"><div><p class="kicker" data-en="YOUR FINANCIAL TOOLKIT" data-fr="VOTRE BOÎTE À OUTILS FINANCIERS">YOUR FINANCIAL TOOLKIT</p><h1 data-en="Plan. Learn. Invest." data-fr="Planifier. Apprendre. Investir.">Plan. Learn. Invest.</h1><p data-en="Free tools and practical knowledge, all in one place." data-fr="Des outils gratuits et des connaissances pratiques, au même endroit.">Free tools and practical knowledge, all in one place.</p></div><div class="hero-mark" aria-hidden="true">↗</div></div>
+  <button id="install" type="button" class="install" data-en="Install the app" data-fr="Installer l’application">Install the app</button>
+  <p id="installed" hidden class="installed" data-en="App installed" data-fr="Application installée">App installed</p>
+</header>
+<main>
+<section id="offline" class="notice" hidden role="status" data-en="You’re offline. The app menu is available, but financial tools and articles require an internet connection." data-fr="Vous êtes hors ligne. Le menu est disponible, mais les outils et articles nécessitent une connexion Internet.">You’re offline. The app menu is available, but financial tools and articles require an internet connection.</section>
+<section id="tools" aria-labelledby="tools-title"><h2 id="tools-title" data-en="Financial tools" data-fr="Outils financiers">Financial tools</h2>
+<div class="cards">
+<a class="tile" href="/retirement/" data-local><span class="tile-icon" aria-hidden="true">↗</span><strong data-en="Retirement Simulator" data-fr="Simulateur de retraite">Retirement Simulator</strong><span data-en="Explore your retirement outlook" data-fr="Explorez vos perspectives de retraite">Explore your retirement outlook</span><span class="arrow" aria-hidden="true">→</span></a>
+<a class="tile" href="/calculators/" data-local><span class="tile-icon" aria-hidden="true">±</span><strong data-en="Calculator Centre" data-fr="Centre de calculateurs">Calculator Centre</strong><span data-en="37 financial calculators" data-fr="37 calculateurs financiers">37 financial calculators</span><span class="arrow" aria-hidden="true">→</span></a>
+<a class="tile" href="/portfolio/" data-local><span class="tile-icon" aria-hidden="true">◉</span><strong data-en="Portfolio Builder" data-fr="Constructeur de portefeuille">Portfolio Builder</strong><span data-en="Model ETF allocations and income" data-fr="Modélisez la répartition et le revenu des FNB">Model ETF allocations and income</span><span class="arrow" aria-hidden="true">→</span></a>
+<a class="tile" href="/etfs/" data-local><span class="tile-icon" aria-hidden="true">▥</span><strong data-en="ETF Research" data-fr="Recherche sur les FNB">ETF Research</strong><span data-en="Explore and compare funds" data-fr="Explorez et comparez les fonds">Explore and compare funds</span><span class="arrow" aria-hidden="true">→</span></a>
+</div></section>
+<section id="learn" aria-labelledby="learn-title"><h2 id="learn-title" data-en="Learn and read" data-fr="Apprendre et lire">Learn and read</h2><div class="cards">
+<a class="tile" href="/learn/" data-local><span class="tile-icon" aria-hidden="true">≡</span><strong data-en="Learning Centre" data-fr="Centre d’apprentissage">Learning Centre</strong><span data-en="46 illustrated lessons and quizzes" data-fr="46 leçons illustrées et questionnaires">46 illustrated lessons and quizzes</span><span class="arrow" aria-hidden="true">→</span></a>
+<a class="tile" href="/guide/" data-local><span class="tile-icon" aria-hidden="true">▤</span><strong data-en="Investor Guide" data-fr="Guide de l’investisseur">Investor Guide</strong><span data-en="Free 2027 edition" data-fr="Édition 2027 gratuite">Free 2027 edition</span><span class="arrow" aria-hidden="true">→</span></a>
+<a class="tile wide" href="https://simplecanadianinvestor2026.substack.com"><span class="tile-icon" aria-hidden="true">▧</span><strong data-en="Latest articles" data-fr="Articles récents">Latest articles</strong><span data-en="Read the Simple Canadian Investor blog on Substack" data-fr="Lisez le blogue Simple Canadian Investor sur Substack">Read the Simple Canadian Investor blog on Substack</span><span class="arrow" aria-hidden="true">↗</span></a>
+</div></section>
+<section id="more" class="more" aria-labelledby="more-title"><h2 id="more-title" data-en="More" data-fr="Plus">More</h2><div class="more-links"><a href="/" data-local data-en="Visit the full website" data-fr="Visiter le site Web complet">Visit the full website</a><a href="/feedback/?resource=general" data-local data-en="Give feedback" data-fr="Donner votre avis">Give feedback</a><button type="button" id="install-help" data-en="Installation help" data-fr="Aide à l’installation">Installation help</button></div><p class="privacy" data-en="Educational only. The creator is not a financial advisor. Financial calculations run in your browser; this app does not collect your financial inputs. GoatCounter records website visits." data-fr="À des fins éducatives uniquement. Le créateur n’est pas conseiller financier. Les calculs se font dans votre navigateur; cette application ne recueille pas vos données financières. GoatCounter comptabilise les visites.">Educational only. The creator is not a financial advisor. Financial calculations run in your browser; this app does not collect your financial inputs. GoatCounter records website visits.</p><p class="version">© 2027 Simple Canadian Investor · App v1.0</p></section>
+</main>
+<nav class="dock" aria-label="App navigation"><a href="#home"><span aria-hidden="true">⌂</span><span data-en="Home" data-fr="Accueil">Home</span></a><a href="#tools"><span aria-hidden="true">⊞</span><span data-en="Tools" data-fr="Outils">Tools</span></a><a href="#learn"><span aria-hidden="true">▤</span><span data-en="Learn" data-fr="Apprendre">Learn</span></a><a href="#more"><span aria-hidden="true">⋯</span><span data-en="More" data-fr="Plus">More</span></a></nav>
+<dialog id="help"><h2 data-en="Install Simple Canadian Investor" data-fr="Installer Simple Canadian Investor">Install Simple Canadian Investor</h2><p data-en="iPhone or iPad: Open this page in Safari, tap Share (or the menu), choose Add to Home Screen, then Add." data-fr="iPhone ou iPad : ouvrez cette page dans Safari, touchez Partager (ou le menu), choisissez Sur l’écran d’accueil, puis Ajouter.">iPhone or iPad: Open this page in Safari, tap Share (or the menu), choose Add to Home Screen, then Add.</p><p data-en="Android: Open this page in Chrome, open its menu, then choose Install app or Add to Home screen." data-fr="Android : ouvrez cette page dans Chrome, ouvrez le menu, puis choisissez Installer l’application ou Ajouter à l’écran d’accueil.">Android: Open this page in Chrome, open its menu, then choose Install app or Add to Home screen.</p><p data-en="Computer: use your browser’s install option if available. If installation is not offered, you can still use this website normally." data-fr="Ordinateur : utilisez l’option d’installation du navigateur si elle existe. Sinon, le site Web reste accessible normalement.">Computer: use your browser’s install option if available. If installation is not offered, you can still use this website normally.</p><button type="button" id="close-help" data-en="Close" data-fr="Fermer">Close</button></dialog>
+</body></html>
